@@ -1,0 +1,10 @@
+Model Performance
+Accuracy: 0.94
+Macro F1-Score: 0.94
+
+Feature Importance:
+Kindly Rate your Sleep Quality: 0.192
+How many times a week do you suffer headaches?: 0.172
+How would you rate you academic performance?: 0.217
+how would you rate your study load?: 0.226
+How many times a week you practice extracurricular activities?: 0.193

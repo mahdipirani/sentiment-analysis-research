@@ -1,0 +1,40 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Build artifacts
+build/
+dist/
+*.build/
+*.dist/
+*.spec
+
+# PyInstaller
+*.manifest
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db

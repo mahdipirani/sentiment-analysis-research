@@ -1,0 +1,18 @@
+How would you rate your stress levels? Analysis
+Number of observations: 520
+Missing values: 0
+Unique classes: [1, 2, 3, 4, 5]
+
+Class Distribution:
+Stress Level 1: 110 (21.15%)
+Stress Level 2: 105 (20.19%)
+Stress Level 3: 125 (24.04%)
+Stress Level 4: 100 (19.23%)
+Stress Level 5: 80 (15.38%)
+
+Correlations with Stress Levels:
+Kindly Rate your Sleep Quality: 0.14
+How many times a week do you suffer headaches?: -0.07
+How would you rate you academic performance?: 0.04
+how would you rate your study load?: 0.38
+How many times a week you practice extracurricular activities?: 0.06
